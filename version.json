@@ -1,15 +1,18 @@
 {
-    "version":  "1.4.0",
+    "version":  "1.4.1",
     "date":  "2026-12-06",
     "notes":  [
-                  "La app avisa cuando hay una versión nueva, con sus novedades (en la barra lateral).",
-                  "Nuevo botón «Buscar actualizaciones» en Configuración.",
-                  "La sincronización comprueba que la app y la web son compatibles y pide actualizar si hace falta.",
-                  "Corregir la rotación a mitad de set ya no pierde las rotaciones jugadas.",
-                  "El informe PDF funciona con plantillas completas (14 jugadoras por equipo)."
+                  "Nuevo «Completar partido» (en Vídeo): añade con el vídeo lo que no diste tiempo a anotar en directo, dentro de cada jugada y sin tocar el marcador.",
+                  "Los puntos «+1» guardan ahora su hora. Si después escribes la acción que dio ese punto, la sustituye.",
+                  "Las acciones anotadas en directo se colocan solas en el vídeo: se alinea una vez y lo que quede desplazado se mueve segundo a segundo con Ctrl+← / Ctrl+→.",
+                  "«Subir a YouTube» propone el título del partido abierto.",
+                  "Fechas y números siempre en castellano, aunque Windows esté en otro idioma.",
+                  "Exportar clips funciona también con Windows en castellano.",
+                  "La ventana de inicio de set cabe en pantallas bajas y los números de rotación se leen bien.",
+                  "Estadísticas: los dos valores de «Pass Rating» ya no se pisan."
               ],
-    "releaseUrl":  "https://github.com/valentinmilitaruu/VolleyScout-releases/releases/tag/v1.4.0",
-    "downloadUrl":  "https://github.com/valentinmilitaruu/VolleyScout-releases/releases/download/v1.4.0/VolleyScoutSetup_v1.4.0.exe",
-    "size":  122804182,
-    "sha256":  "171a1423ca9ef1f52308201076353fcf0e08d77253a3e60a4254d9f3c8493767"
+    "releaseUrl":  "https://github.com/valentinmilitaruu/VolleyScout-releases/releases/tag/v1.4.1",
+    "downloadUrl":  "https://github.com/valentinmilitaruu/VolleyScout-releases/releases/download/v1.4.1/VolleyScoutSetup_v1.4.1.exe",
+    "size":  122828602,
+    "sha256":  "3ec8e12828adc40a43aade433fccae955b144ef2d84bf5c4ed208507155fc298"
 }
