@@ -1,0 +1,15 @@
+{
+    "version":  "1.4.0",
+    "date":  "2026-12-06",
+    "notes":  [
+                  "La app avisa cuando hay una versión nueva, con sus novedades (en la barra lateral).",
+                  "Nuevo botón «Buscar actualizaciones» en Configuración.",
+                  "La sincronización comprueba que la app y la web son compatibles y pide actualizar si hace falta.",
+                  "Corregir la rotación a mitad de set ya no pierde las rotaciones jugadas.",
+                  "El informe PDF funciona con plantillas completas (14 jugadoras por equipo)."
+              ],
+    "releaseUrl":  "https://github.com/valentinmilitaruu/VolleyScout-releases/releases/tag/v1.4.0",
+    "downloadUrl":  "https://github.com/valentinmilitaruu/VolleyScout-releases/releases/download/v1.4.0/VolleyScoutSetup_v1.4.0.exe",
+    "size":  122804182,
+    "sha256":  "171a1423ca9ef1f52308201076353fcf0e08d77253a3e60a4254d9f3c8493767"
+}
