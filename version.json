@@ -1,17 +1,12 @@
 {
-    "version":  "1.5.0",
+    "version":  "1.5.1",
     "date":  "2026-12-23",
     "notes":  [
-                  "Diseño nuevo en toda la app, con modo claro y oscuro (botón en la barra lateral; se recuerda al cerrar).",
-                  "Tu equipo local siempre en azul y el visitante siempre en rojo, en todas las pantallas.",
-                  "Nuevo «Directo» en el scouting: publica el marcador en la web y copia el enlace para las familias.",
-                  "Los filtros «Estado» (Partidos) y «Posición» (Jugadoras) ya funcionan.",
-                  "Vídeo: «Mis análisis» ya no se queda en 0 clips y la app no se cierra al pausar.",
-                  "Estadísticas: corregida la evolución del marcador.",
-                  "La barra lateral ya no dice «Sin configurar» cuando la sincronización está puesta."
+                  "Actualizar desde la propia app: pulsa «Actualizar» y se descarga, se instala y se vuelve a abrir sola.",
+                  "El aviso de versión nueva ya no sale cortado: queda siempre a la vista, abajo en la barra lateral."
               ],
-    "releaseUrl":  "https://github.com/valentinmilitaruu/VolleyScout-releases/releases/tag/v1.5.0",
-    "downloadUrl":  "https://github.com/valentinmilitaruu/VolleyScout-releases/releases/download/v1.5.0/VolleyScoutSetup_v1.5.0.exe",
-    "size":  122840874,
-    "sha256":  "42ef92350c4014d3fbaa9767ea2d4ae59e38469dff2f194601dd86a59e17e44a"
+    "releaseUrl":  "https://github.com/valentinmilitaruu/VolleyScout-releases/releases/tag/v1.5.1",
+    "downloadUrl":  "https://github.com/valentinmilitaruu/VolleyScout-releases/releases/download/v1.5.1/VolleyScoutSetup_v1.5.1.exe",
+    "size":  122856872,
+    "sha256":  "721358ffed7ed8dc7d8bf50b62c77349bab2d9e56eaf3ce8562d2c4c0d224483"
 }
